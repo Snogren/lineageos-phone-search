@@ -10,9 +10,51 @@
     "device_type": "not filtered"
   },
   "source": "https://github.com/LineageOS/lineage_wiki/tree/main/_data/devices",
-  "total_devices": 795,
-  "matched": 102,
+  "total_devices": 805,
+  "matched": 106,
   "phones": [
+    {
+      "id": "P26",
+      "codename": "P26",
+      "vendor": "Zinwa",
+      "name": "P26",
+      "models": [],
+      "type": "phone",
+      "release": "2026-11",
+      "release_key": "2026-11",
+      "screen_sizes": [
+        4.5
+      ],
+      "screen_size": 4.5,
+      "screen_tech": "IPS LCD",
+      "networks": [
+        "2G GSM",
+        "2G CDMA",
+        "3G UMTS",
+        "3G CDMA2000",
+        "4G LTE"
+      ],
+      "has_4g": true,
+      "has_5g": false,
+      "has_jack": true,
+      "peripherals": [
+        "3.5mm jack",
+        "Accelerometer",
+        "Compass",
+        "Dual SIM",
+        "GPS",
+        "Gyroscope",
+        "Hardware keyboard",
+        "NFC",
+        "Proximity sensor"
+      ],
+      "versions": [
+        "24.0"
+      ],
+      "active": true,
+      "wiki_url": "https://wiki.lineageos.org/devices/P26/",
+      "ebay_query": "Zinwa P26"
+    },
     {
       "id": "rosemary_variant4",
       "codename": "rosemary",
@@ -1932,6 +1974,109 @@
       "ebay_query": "Xiaomi Redmi Note 8"
     },
     {
+      "id": "raphael_variant1",
+      "codename": "raphael",
+      "vendor": "Xiaomi",
+      "name": "Mi 9T Pro",
+      "models": [
+        "M1903F11G"
+      ],
+      "type": "phone",
+      "release": "2019-08",
+      "release_key": "2019-08",
+      "screen_sizes": [
+        6.39
+      ],
+      "screen_size": 6.39,
+      "screen_tech": "AMOLED",
+      "networks": [
+        "2G GSM",
+        "2G CDMA",
+        "3G UMTS",
+        "4G LTE"
+      ],
+      "has_4g": true,
+      "has_5g": false,
+      "has_jack": true,
+      "peripherals": [
+        "3.5mm jack",
+        "A-GPS",
+        "Accelerometer",
+        "Compass",
+        "Dual SIM",
+        "Dual-frequency GNSS",
+        "FM radio",
+        "Fingerprint reader",
+        "BeiDou",
+        "Galileo",
+        "GLONASS",
+        "GPS",
+        "QZSS",
+        "Gyroscope",
+        "Light sensor",
+        "NFC",
+        "Proximity sensor",
+        "USB OTG"
+      ],
+      "versions": [
+        "24.0"
+      ],
+      "active": true,
+      "wiki_url": "https://wiki.lineageos.org/devices/raphael/",
+      "ebay_query": "Xiaomi Mi 9T Pro M1903F11G"
+    },
+    {
+      "id": "raphael_variant3",
+      "codename": "raphael",
+      "vendor": "Xiaomi",
+      "name": "Redmi K20 Pro (India)",
+      "models": [
+        "M1903F11I"
+      ],
+      "type": "phone",
+      "release": "2019-07",
+      "release_key": "2019-07",
+      "screen_sizes": [
+        6.39
+      ],
+      "screen_size": 6.39,
+      "screen_tech": "AMOLED",
+      "networks": [
+        "2G GSM",
+        "2G CDMA",
+        "3G UMTS",
+        "4G LTE"
+      ],
+      "has_4g": true,
+      "has_5g": false,
+      "has_jack": true,
+      "peripherals": [
+        "3.5mm jack",
+        "A-GPS",
+        "Accelerometer",
+        "Compass",
+        "Dual SIM",
+        "Dual-frequency GNSS",
+        "FM radio",
+        "Fingerprint reader",
+        "BeiDou",
+        "Galileo",
+        "GLONASS",
+        "GPS",
+        "QZSS",
+        "Gyroscope",
+        "Light sensor",
+        "Proximity sensor",
+        "USB OTG"
+      ],
+      "versions": [
+        "24.0"
+      ],
+      "active": true,
+      "wiki_url": "https://wiki.lineageos.org/devices/raphael/",
+      "ebay_query": "Xiaomi Redmi K20 Pro (India) M1903F11I"
+    },
+    {
       "id": "vela",
       "codename": "vela",
       "vendor": "Xiaomi",
@@ -2206,6 +2351,59 @@
       "active": true,
       "wiki_url": "https://wiki.lineageos.org/devices/davinci/",
       "ebay_query": "Xiaomi Mi 9T M1903F10G"
+    },
+    {
+      "id": "raphael_variant2",
+      "codename": "raphael",
+      "vendor": "Xiaomi",
+      "name": "Redmi K20 Pro (China)",
+      "models": [
+        "M1903F11A",
+        "M1903F11C"
+      ],
+      "type": "phone",
+      "release": "2019-05",
+      "release_key": "2019-05",
+      "screen_sizes": [
+        6.39
+      ],
+      "screen_size": 6.39,
+      "screen_tech": "AMOLED",
+      "networks": [
+        "2G GSM",
+        "2G CDMA",
+        "3G UMTS",
+        "4G LTE"
+      ],
+      "has_4g": true,
+      "has_5g": false,
+      "has_jack": true,
+      "peripherals": [
+        "3.5mm jack",
+        "A-GPS",
+        "Accelerometer",
+        "Compass",
+        "Dual SIM",
+        "Dual-frequency GNSS",
+        "FM radio",
+        "Fingerprint reader",
+        "BeiDou",
+        "Galileo",
+        "GLONASS",
+        "GPS",
+        "QZSS",
+        "Gyroscope",
+        "Light sensor",
+        "NFC",
+        "Proximity sensor",
+        "USB OTG"
+      ],
+      "versions": [
+        "24.0"
+      ],
+      "active": true,
+      "wiki_url": "https://wiki.lineageos.org/devices/raphael/",
+      "ebay_query": "Xiaomi Redmi K20 Pro (China) (M1903F11A,M1903F11C)"
     },
     {
       "id": "kane_variant2",
